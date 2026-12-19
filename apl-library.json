@@ -1,0 +1,20 @@
+{
+  "name": "zephon",
+  "package": "zephon",
+  "version": "1.0.0",
+  "title": "مكتبة zephon للغة APL",
+  "description": "مكتبة zephon للغة APL. كلمات عربية للغة APL تلف حزمة zephon.",
+  "entry": "zephon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zephon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zephon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zephon"
+}
